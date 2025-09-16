@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Interaktif Sepak Bola</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .active-tab {
+            background-color: #059669; /* emerald-600 */
+            color: white;
+            border-color: #059669; /* emerald-600 */
+        }
+        .inactive-tab {
+            background-color: #F3F4F6; /* gray-100 */
+            color: #374151; /* gray-700 */
+        }
+        .content-panel {
+            display: none;
+        }
+        .content-panel.active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <header class="bg-emerald-700 text-white shadow-md">
+        <div class="container mx-auto px-6 py-4">
+            <h1 class="text-3xl font-bold">Panduan Interaktif Sepak Bola</h1>
+            <p class="mt-1">Memahami permainan terpopuler di dunia dengan mudah.</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-8">
+        
+        <section id="pengenalan" class="mb-12">
+            <h2 class="text-2xl font-semibold text-emerald-800 mb-4">Selamat Datang!</h2>
+            <p class="text-lg">Sepak bola adalah olahraga tim yang dimainkan oleh dua tim yang saling berhadapan di lapangan. Tujuan utamanya sederhana: mencetak gol lebih banyak dari lawan Anda. Aplikasi ini akan memandu Anda melalui dasar-dasar, cara bermain, dan aturan-aturan penting secara interaktif.</p>
+        </section>
+
+        <section id="dasar" class="mb-12">
+            <h2 class="text-2xl font-semibold text-emerald-800 mb-4">Dasar-Dasar Permainan</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="text-5xl mb-3">👥</div>
+                    <h3 class="text-xl font-semibold mb-2">Pemain</h3>
+                    <p>Setiap tim terdiri dari <strong>11 pemain</strong> di lapangan, termasuk <strong>1 penjaga gawang (kiper)</strong> yang bertugas menjaga gawang.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="text-5xl mb-3">⏱️</div>
+                    <h3 class="text-xl font-semibold mb-2">Durasi</h3>
+                    <p>Pertandingan normal berlangsung selama <strong>90 menit</strong>, dibagi menjadi dua babak (2 x 45 menit) dengan istirahat 15 menit.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="text-5xl mb-3">⚽</div>
+                    <h3 class="text-xl font-semibold mb-2">Memulai Laga</h3>
+                    <p>Permainan dimulai dengan tendangan awal (<em>kick-off</em>) dari titik tengah lapangan pada setiap awal babak dan setelah gol terjadi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="aturan" class="mb-12">
+            <h2 class="text-2xl font-semibold text-emerald-800 mb-4">Aturan Penting & Visualisasi Lapangan</h2>
+            <p class="mb-6">Jelajahi aturan-aturan kunci dalam sepak bola dengan mengeklik kategori di bawah ini. Diagram lapangan akan menunjukkan di mana aksi tersebut terjadi untuk membantu Anda memahaminya secara visual.</p>
+            
+            <div class="flex flex-col lg:flex-row gap-8">
+                <div class="lg:w-1/2">
+                    <div class="bg-white p-6 rounded-lg shadow-lg h-full">
+                        <div class="flex flex-wrap gap-2 mb-6 border-b pb-4">
+                            <button class="rule-tab py-2 px-4 rounded-md font-semibold transition-all duration-200 border-2 border-transparent" data-target="gol">Gol</button>
+                            <button class="rule-tab py-2 px-4 rounded-md font-semibold transition-all duration-200 border-2 border-transparent" data-target="bola-keluar">Bola Keluar</button>
+                            <button class="rule-tab py-2 px-4 rounded-md font-semibold transition-all duration-200 border-2 border-transparent" data-target="offside">Offside</button>
+                            <button class="rule-tab py-2 px-4 rounded-md font-semibold transition-all duration-200 border-2 border-transparent" data-target="pelanggaran">Pelanggaran</button>
+                        </div>
+
+                        <div id="gol" class="content-panel">
+                            <h3 class="text-xl font-bold text-emerald-700 mb-2">Gol</h3>
+                            <p>Gol dianggap sah jika <strong>seluruh bagian bola</strong> telah melewati garis gawang di antara kedua tiang dan di bawah mistar gawang. Ini adalah tujuan utama permainan!</p>
+                        </div>
+                        <div id="bola-keluar" class="content-panel">
+                            <h3 class="text-xl font-bold text-emerald-700 mb-2">Bola Keluar Lapangan</h3>
+                            <div class="space-y-4">
+                                <div>
+                                    <h4 class="font-semibold">Lemparan ke Dalam (<em>Throw-in</em>)</h4>
+                                    <p>Jika bola keluar melewati garis samping. Bola dilempar kembali ke dalam permainan oleh tim yang tidak menyentuh bola terakhir.</p>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Tendangan Sudut (<em>Corner Kick</em>)</h4>
+                                    <p>Diberikan kepada tim penyerang jika tim bertahan terakhir menyentuh bola sebelum keluar dari garis gawang mereka.</p>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Tendangan Gawang (<em>Goal Kick</em>)</h4>
+                                    <p>Diberikan kepada tim bertahan jika tim penyerang terakhir menyentuh bola sebelum keluar dari garis gawang.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="offside" class="content-panel">
+                            <h3 class="text-xl font-bold text-emerald-700 mb-2">Offside</h3>
+                            <p>Aturan ini mencegah pemain penyerang hanya menunggu bola di dekat gawang lawan. Seorang pemain dianggap <em>offside</em> jika ia berada lebih dekat ke garis gawang lawan daripada bola dan pemain bertahan kedua terakhir saat bola dioperkan kepadanya.</p>
+                        </div>
+                        <div id="pelanggaran" class="content-panel">
+                            <h3 class="text-xl font-bold text-emerald-700 mb-2">Pelanggaran & Hukuman</h3>
+                             <div class="space-y-4">
+                                <div>
+                                    <h4 class="font-semibold">Tendangan Bebas (<em>Free Kick</em>)</h4>
+                                    <p>Diberikan setelah terjadi pelanggaran seperti menjegal atau mendorong. Bisa bersifat langsung (boleh langsung ke gawang) atau tidak langsung.</p>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Tendangan Penalti (<em>Penalty Kick</em>)</h4>
+                                    <p>Hukuman khusus jika pelanggaran dilakukan oleh tim bertahan di dalam kotak penaltinya sendiri. Dilakukan dari titik penalti.</p>
+                                </div>
+                                <div class="flex gap-4">
+                                    <div class="p-3 rounded-lg bg-yellow-300 text-yellow-800 font-bold">Kartu Kuning: Peringatan</div>
+                                    <div class="p-3 rounded-lg bg-red-500 text-white font-bold">Kartu Merah: Dikeluarkan</div>
+                                </div>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 flex items-center justify-center">
+                    <div class="bg-green-600 p-4 rounded-lg shadow-lg w-full max-w-xl aspect-[3/2]">
+                        <canvas id="fieldCanvas" class="bg-green-500 w-full h-full rounded"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="kesimpulan" class="mt-12 pt-8 border-t">
+             <h2 class="text-2xl font-semibold text-emerald-800 mb-4">Kesimpulan</h2>
+            <p class="text-lg">Sepak bola adalah permainan yang dinamis yang menggabungkan strategi, kerja sama tim, dan keahlian individu. Meskipun ada banyak aturan detail, pemahaman dasar yang telah Anda jelajahi di sini sudah cukup untuk mulai menikmati dan memahami jalannya sebuah pertandingan. Selamat menonton!</p>
+        </section>
+    </main>
+    
+    <footer class="bg-emerald-800 text-white mt-12">
+        <div class="container mx-auto px-6 py-4 text-center">
+            <p>&copy; 2025 Panduan Interaktif Sepak Bola, Dibuat untuk tujuan edukasi. </p>
+        </div>
+    </footer>
+
+    <script>
+        const tabs = document.querySelectorAll('.rule-tab');
+        const contentPanels = document.querySelectorAll('.content-panel');
+        const canvas = document.getElementById('fieldCanvas');
+        const ctx = canvas.getContext('2d');
+        let currentRule = 'gol';
+
+        function drawField() {
+            const rect = canvas.parentElement.getBoundingClientRect();
+            canvas.width = rect.width;
+            canvas.height = rect.height;
+
+            const w = canvas.width;
+            const h = canvas.height;
+            
+            ctx.clearRect(0, 0, w, h);
+            ctx.strokeStyle = 'rgba(255, 255, 255, 0.7)';
+            ctx.lineWidth = 2;
+
+            ctx.strokeRect(w * 0.05, h * 0.05, w * 0.9, h * 0.9);
+            ctx.beginPath();
+            ctx.moveTo(w * 0.5, h * 0.05);
+            ctx.lineTo(w * 0.5, h * 0.95);
+            ctx.stroke();
+
+            ctx.beginPath();
+            ctx.arc(w * 0.5, h * 0.5, h * 0.15, 0, 2 * Math.PI);
+            ctx.stroke();
+            
+            ctx.beginPath();
+            ctx.arc(w * 0.5, h * 0.5, 3, 0, 2 * Math.PI);
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.7)';
+            ctx.fill();
+
+            ctx.strokeRect(w * 0.05, h * 0.2, w * 0.15, h * 0.6);
+            ctx.strokeRect(w * 0.8, h * 0.2, w * 0.15, h * 0.6);
+            
+            ctx.strokeRect(w * 0.05, h * 0.35, w * 0.07, h * 0.3);
+            ctx.strokeRect(w * 0.88, h * 0.35, w * 0.07, h * 0.3);
+
+            ctx.beginPath();
+            ctx.moveTo(w * 0.05, h * 0.45);
+            ctx.lineTo(w * 0.02, h * 0.45);
+            ctx.lineTo(w * 0.02, h * 0.55);
+            ctx.lineTo(w * 0.05, h * 0.55);
+            ctx.stroke();
+            
+            ctx.beginPath();
+            ctx.moveTo(w * 0.95, h * 0.45);
+            ctx.lineTo(w * 0.98, h * 0.45);
+            ctx.lineTo(w * 0.98, h * 0.55);
+            ctx.lineTo(w * 0.95, h * 0.55);
+            ctx.stroke();
+        }
+
+        function highlightArea(rule) {
+            drawField();
+            const w = canvas.width;
+            const h = canvas.height;
+            ctx.fillStyle = 'rgba(255, 255, 0, 0.4)';
+            ctx.strokeStyle = 'yellow';
+            ctx.lineWidth = 3;
+
+            switch (rule) {
+                case 'gol':
+                    ctx.fillRect(w * 0.02, h * 0.45, w * 0.03, h * 0.1);
+                    ctx.fillRect(w * 0.95, h * 0.45, w * 0.03, h * 0.1);
+                    break;
+                case 'bola-keluar':
+                    ctx.beginPath();
+                    ctx.arc(w * 0.05, h * 0.05, 10, 0, Math.PI / 2);
+                    ctx.stroke();
+                    ctx.beginPath();
+                    ctx.arc(w * 0.95, h * 0.05, 10, Math.PI / 2, Math.PI);
+                    ctx.stroke();
+                    ctx.beginPath();
+                    ctx.arc(w * 0.05, h * 0.95, 10, -Math.PI/2, 0);
+                    ctx.stroke();
+                    ctx.beginPath();
+                    ctx.arc(w * 0.95, h * 0.95, 10, Math.PI, Math.PI * 1.5);
+                    ctx.stroke();
+                    break;
+                case 'offside':
+                    ctx.fillStyle = 'rgba(255, 0, 0, 0.3)';
+                    ctx.fillRect(w * 0.5, h * 0.05, w * 0.45, h * 0.9);
+                    break;
+                case 'pelanggaran':
+                    ctx.beginPath();
+                    ctx.arc(w * 0.25, h * 0.5, 5, 0, 2 * Math.PI);
+                    ctx.fillStyle = 'yellow';
+                    ctx.fill();
+                    
+                    ctx.fillRect(w * 0.8, h * 0.2, w * 0.15, h * 0.6);
+                    break;
+            }
+        }
+
+        function setActiveTab(targetId) {
+            tabs.forEach(tab => {
+                if (tab.dataset.target === targetId) {
+                    tab.classList.add('active-tab');
+                    tab.classList.remove('inactive-tab');
+                } else {
+                    tab.classList.remove('active-tab');
+                    tab.classList.add('inactive-tab');
+                }
+            });
+
+            contentPanels.forEach(panel => {
+                if (panel.id === targetId) {
+                    panel.classList.add('active');
+                } else {
+                    panel.classList.remove('active');
+                }
+            });
+            
+            currentRule = targetId;
+            highlightArea(currentRule);
+        }
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                setActiveTab(tab.dataset.target);
+            });
+        });
+
+        window.addEventListener('resize', () => highlightArea(currentRule));
+        
+        setActiveTab('gol');
+    </script>
+</body>
+</html>
